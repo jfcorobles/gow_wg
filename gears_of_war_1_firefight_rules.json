@@ -1,0 +1,870 @@
+{
+  "meta": {
+    "sistema_base": "Grimdark Future: Firefight (v3.6.0)",
+    "ambientacion": "Gears of War 1 (Emergence Day / Ephyra)",
+    "escala_miniaturas": "32mm Heroic Scale",
+    "unidad_medida": "Pulgadas (\") para juego / Milímetros (mm) para miniaturas"
+  },
+  "reglas_generales": {
+    "preparacion": {
+      "tablero": "22\" x 30\" (escaramuzas) o 36\" x 36\" (3-4 jugadores / jefes)",
+      "escenografia": "Muros bajos de cobertura (20-25mm alto) y ruinas bloqueantes",
+      "objetivos": "3 a 5 marcadores colocados en el centro de la mesa",
+      "duracion": "4 rondas completas"
+    },
+    "mecanicas_base": {
+      "tirada_dados": "Dados de 6 caras (D6). Igualar o superar el valor de Calidad o Defensa es éxito. Un 6 siempre acierta; un 1 siempre falla.",
+      "activacion": "Alterna (un jugador activa una unidad completa, luego el rival activa una, y así sucesivamente hasta agotar unidades).",
+      "cobertura": "+1 a las tiradas de Defensa contra disparos si la unidad está detrás de un muro bajo o dentro de ruinas.",
+      "moral_aturdido": "Si una unidad pierde la mitad de sus miembros o pierde cuerpo a cuerpo, chequea Calidad. Si falla queda Aturdida (Shaken): no captura objetivos y debe gastar su siguiente activación entera en recuperarse.",
+      "control_objetivos": "Controlas un marcador si tienes una unidad (no aturdida) a 3\" o menos sin enemigos a esa distancia al final de la ronda 4."
+    },
+    "acciones_por_activacion": [
+      {
+        "accion": "Mantener posición (Hold)",
+        "movimiento": "0\"",
+        "dispara": true,
+        "descripcion": "No se mueve y dispara con todas sus armas."
+      },
+      {
+        "accion": "Avanzar (Advance)",
+        "movimiento": "Hasta 6\"",
+        "dispara": true,
+        "descripcion": "Mueve hasta 6\" y luego puede disparar."
+      },
+      {
+        "accion": "Correr (Rush)",
+        "movimiento": "Hasta 12\"",
+        "dispara": false,
+        "descripcion": "Mueve el doble de distancia; no puede disparar ni cargar."
+      },
+      {
+        "accion": "Cargar (Charge)",
+        "movimiento": "Hasta 12\"",
+        "dispara": false,
+        "descripcion": "Mueve hasta chocar base con base contra un enemigo para pelear cuerpo a cuerpo."
+      }
+    ],
+    "adaptacion_multijugador": {
+      "2_vs_2": "Cada equipo divide sus puntos entre 2 jugadores y alternan activaciones (Equipo A J1 -> Equipo B J1 -> Equipo A J2 -> Equipo B J2).",
+      "todos_contra_todos_3_4": "Cada jugador lleva 150-200 pts y despliega en una esquina. Al inicio de cada ronda tiran D6 para definir el orden de activación.",
+      "horda_cooperativa": "3 o 4 jugadores llevan 1 héroe cada uno. Los Locust actúan por IA: si tienen línea de visión y alcance disparan al más cercano; si no, corren hacia el héroe u objetivo más cercano."
+    }
+  },
+  "glosario_reglas_especiales": {
+    "Ambush": "Puede desplegarse en cualquier punto a más de 9\" de enemigos después del turno 1 (simula agujeros de emergencia Locust).",
+    "AP(X)": "Perforación de armadura: resta X a la tirada de Defensa del objetivo.",
+    "Blast(X)": "Explosivo: multiplica los impactos por X (hasta el número de miniaturas en la unidad objetivo) e ignora cobertura.",
+    "Deadly(X)": "Letal: cada herida no salvada se multiplica por X (ideal contra unidades con Tough).",
+    "Fast": "Rápido: mueve 8\" al Avanzar y 16\" al Correr o Cargar.",
+    "Fear(X)": "Miedo: cuenta como haber hecho +X heridas adicionales al calcular quién ganó el combate cuerpo a cuerpo.",
+    "Fearless": "Sin miedo: puede repetir tiradas de moral fallidas.",
+    "Flying": "Volador: ignora terreno difícil y obstáculos al moverse.",
+    "Furious": "Furioso: recibe +1 ataque en cuerpo a cuerpo cuando realiza una acción de Carga.",
+    "Hero": "Héroe: las unidades amigas a 12\" o menos pueden usar el valor de Calidad de este personaje para chequeos de moral.",
+    "Impact(X)": "Impacto: causa X impactos automáticos al chocar en una acción de Carga.",
+    "Limited": "Limitado: el arma solo puede usarse una vez por partida (ej. granadas o Martillo del Alba).",
+    "Regeneration": "Regeneración: al recibir una herida, tira un dado extra; con 5+ ignora ese daño.",
+    "Relentless": "Implacable: obtiene +1 ataque adicional cuando dispara usando la acción Mantener posición (Hold).",
+    "Rending": "Desgarrador: los resultados de 6 al impactar obtienen AP(4) automático e ignoran Regeneración.",
+    "Scout": "Explorador: tras desplegar todos, puede moverse 12\" gratis antes de empezar la ronda 1.",
+    "Slow": "Lento: solo mueve 4\" al Avanzar y 8\" al Correr o Cargar.",
+    "Sniper": "Francotirador: dispara a Calidad 2+, ignora cobertura y el atacante elige exactamente qué miniatura del grupo recibe el tiro.",
+    "Stealth": "Sigilo: los enemigos sufren -1 para impactarle con disparos realizados a más de 12\" de distancia.",
+    "Tough(X)": "Resistencia: necesita recibir X heridas acumuladas para ser eliminado de la mesa."
+  },
+  "ejemplos_listas_por_puntos": [
+    {
+      "nombre_formato": "Escaramuza Clásica (300 pts vs 300 pts)",
+      "descripcion": "Partida equilibrada de 45 minutos ideal para aprender cobertura, explosivos y combate cercano.",
+      "CGO": {
+        "total_puntos": 295,
+        "unidades": [
+          {
+            "id": "cgo_marcus_fenix",
+            "cantidad": 1,
+            "subtotal": 115
+          },
+          {
+            "id": "cgo_dominic_santiago",
+            "cantidad": 1,
+            "subtotal": 95
+          },
+          {
+            "id": "cgo_gear_francotirador",
+            "cantidad": 1,
+            "subtotal": 45
+          },
+          {
+            "id": "cgo_gear_granadero",
+            "cantidad": 1,
+            "subtotal": 40
+          }
+        ]
+      },
+      "Horda_Locust": {
+        "total_puntos": 290,
+        "unidades": [
+          {
+            "id": "locust_guardia_theron",
+            "cantidad": 1,
+            "subtotal": 110
+          },
+          {
+            "id": "locust_boomer",
+            "cantidad": 1,
+            "subtotal": 95
+          },
+          {
+            "id": "locust_drone",
+            "cantidad": 2,
+            "subtotal": 60
+          },
+          {
+            "id": "locust_wretch",
+            "cantidad": 1,
+            "subtotal": 25
+          }
+        ]
+      }
+    },
+    {
+      "nombre_formato": "Cacería de Jefes / Asalto al Corpser (500 pts vs 500 pts)",
+      "descripcion": "Escenario épico donde todo el Pelotón Delta enfrenta a un monstruo gigante y sus escoltas.",
+      "CGO": {
+        "total_puntos": 500,
+        "unidades": [
+          {
+            "id": "cgo_marcus_fenix",
+            "cantidad": 1,
+            "subtotal": 115
+          },
+          {
+            "id": "cgo_augustus_cole",
+            "cantidad": 1,
+            "subtotal": 100
+          },
+          {
+            "id": "cgo_dominic_santiago",
+            "cantidad": 1,
+            "subtotal": 95
+          },
+          {
+            "id": "cgo_damon_baird",
+            "cantidad": 1,
+            "subtotal": 95
+          },
+          {
+            "id": "cgo_martillo_alba",
+            "cantidad": 1,
+            "subtotal": 65
+          },
+          {
+            "id": "cgo_anthony_carmine",
+            "cantidad": 1,
+            "subtotal": 30
+          }
+        ]
+      },
+      "Horda_Locust": {
+        "total_puntos": 500,
+        "unidades": [
+          {
+            "id": "locust_corpser",
+            "cantidad": 1,
+            "subtotal": 320
+          },
+          {
+            "id": "locust_drone",
+            "cantidad": 4,
+            "subtotal": 120
+          },
+          {
+            "id": "locust_kryll_swarm",
+            "cantidad": 1,
+            "subtotal": 60
+          }
+        ]
+      }
+    },
+    {
+      "nombre_formato": "La Tumba de la Berserker (250 pts vs 250 pts)",
+      "descripcion": "Escenario narrativo asimétrico donde la CGO debe sobrevivir y usar el Martillo del Alba contra una Berserker.",
+      "CGO": {
+        "total_puntos": 250,
+        "unidades": [
+          {
+            "id": "cgo_marcus_fenix",
+            "cantidad": 1,
+            "subtotal": 115
+          },
+          {
+            "id": "cgo_martillo_alba",
+            "cantidad": 1,
+            "subtotal": 65
+          },
+          {
+            "id": "cgo_anthony_carmine",
+            "cantidad": 1,
+            "subtotal": 30
+          },
+          {
+            "id": "cgo_gear_granadero",
+            "cantidad": 1,
+            "subtotal": 40
+          }
+        ]
+      },
+      "Horda_Locust": {
+        "total_puntos": 245,
+        "unidades": [
+          {
+            "id": "locust_berserker",
+            "cantidad": 1,
+            "subtotal": 195
+          },
+          {
+            "id": "locust_wretch",
+            "cantidad": 2,
+            "subtotal": 50
+          }
+        ]
+      }
+    }
+  ],
+  "facciones": {
+    "CGO": [
+      {
+        "id": "cgo_marcus_fenix",
+        "nombre": "Marcus Fenix",
+        "puntos": 115,
+        "rol": "Héroe / Líder de Escuadrón",
+        "stats": {
+          "calidad": "3+",
+          "defensa": "3+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Rifle Lancer",
+            "alcance": "24\"",
+            "ataques": 2,
+            "reglas": [
+              "AP(1)"
+            ]
+          },
+          {
+            "nombre": "Motosierra Lancer",
+            "alcance": "Melee",
+            "ataques": 2,
+            "reglas": [
+              "AP(2)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Hero",
+          "Fearless"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "32-35",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "cgo_dominic_santiago",
+        "nombre": "Dominic Santiago",
+        "puntos": 95,
+        "rol": "Héroe / Especialista de Asalto",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "3+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Escopeta Gnasher",
+            "alcance": "12\"",
+            "ataques": 3,
+            "reglas": [
+              "AP(1)"
+            ]
+          },
+          {
+            "nombre": "Cuchillo de Combate",
+            "alcance": "Melee",
+            "ataques": 2,
+            "reglas": []
+          }
+        ],
+        "reglas_especiales": [
+          "Fast"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "32-35",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "cgo_augustus_cole",
+        "nombre": "Augustus 'Cole Train' Cole",
+        "puntos": 100,
+        "rol": "Héroe / Choque y Supresión",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "3+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Escopeta Gnasher",
+            "alcance": "12\"",
+            "ataques": 3,
+            "reglas": [
+              "AP(1)"
+            ]
+          },
+          {
+            "nombre": "Placaje de Thrashball",
+            "alcance": "Melee",
+            "ataques": 3,
+            "reglas": [
+              "Impact(2)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fearless",
+          "Furious"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "34-36",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "cgo_damon_baird",
+        "nombre": "Damon Baird",
+        "puntos": 95,
+        "rol": "Héroe / Ingeniero Táctico",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "3+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Rifle Lancer",
+            "alcance": "24\"",
+            "ataques": 2,
+            "reglas": []
+          },
+          {
+            "nombre": "Pistola Boltok",
+            "alcance": "12\"",
+            "ataques": 1,
+            "reglas": [
+              "AP(2)"
+            ]
+          },
+          {
+            "nombre": "Motosierra Lancer",
+            "alcance": "Melee",
+            "ataques": 1,
+            "reglas": [
+              "AP(1)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Relentless",
+          "Scout"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "32-35",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "cgo_anthony_carmine",
+        "nombre": "Gear Estándar / Anthony Carmine",
+        "puntos": 30,
+        "rol": "Infantería de Línea",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Rifle Lancer",
+            "alcance": "24\"",
+            "ataques": 2,
+            "reglas": []
+          },
+          {
+            "nombre": "Motosierra Lancer",
+            "alcance": "Melee",
+            "ataques": 1,
+            "reglas": [
+              "AP(1)"
+            ]
+          }
+        ],
+        "reglas_especiales": [],
+        "dimensiones_mini": {
+          "altura_mm": "32-35",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "cgo_gear_francotirador",
+        "nombre": "Gear Francotirador",
+        "puntos": 45,
+        "rol": "Apoyo a Larga Distancia",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Rifle de Francotirador Longshot",
+            "alcance": "36\"",
+            "ataques": 1,
+            "reglas": [
+              "AP(2)",
+              "Sniper"
+            ]
+          },
+          {
+            "nombre": "Pistola Snub",
+            "alcance": "12\"",
+            "ataques": 1,
+            "reglas": []
+          }
+        ],
+        "reglas_especiales": [
+          "Stealth"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "32-35",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "cgo_gear_granadero",
+        "nombre": "Gear Granadero / Demoliciones",
+        "puntos": 40,
+        "rol": "Asalto y Control de Área",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Escopeta Gnasher",
+            "alcance": "12\"",
+            "ataques": 2,
+            "reglas": [
+              "AP(1)"
+            ]
+          },
+          {
+            "nombre": "Granada de Fragmentación Bolo",
+            "alcance": "6\"",
+            "ataques": 1,
+            "reglas": [
+              "Blast(3)",
+              "Limited"
+            ]
+          }
+        ],
+        "reglas_especiales": [],
+        "dimensiones_mini": {
+          "altura_mm": "32-35",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "cgo_martillo_alba",
+        "nombre": "Operador del Martillo del Alba",
+        "puntos": 65,
+        "rol": "Artillería Orbital (Antimonstruos)",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Designador Martillo del Alba",
+            "alcance": "36\"",
+            "ataques": 1,
+            "reglas": [
+              "Blast(3)",
+              "AP(4)",
+              "Deadly(3)",
+              "Limited"
+            ]
+          },
+          {
+            "nombre": "Pistola Snub",
+            "alcance": "12\"",
+            "ataques": 2,
+            "reglas": []
+          }
+        ],
+        "reglas_especiales": [],
+        "dimensiones_mini": {
+          "altura_mm": "32-35",
+          "peana_mm": 32
+        }
+      }
+    ],
+    "Horda_Locust": [
+      {
+        "id": "locust_general_raam",
+        "nombre": "General RAAM",
+        "puntos": 230,
+        "rol": "Comandante Supremo / Jefe",
+        "stats": {
+          "calidad": "2+",
+          "defensa": "2+",
+          "tough": 6
+        },
+        "armas": [
+          {
+            "nombre": "Ametralladora Pesada Troika (Portátil)",
+            "alcance": "30\"",
+            "ataques": 4,
+            "reglas": [
+              "AP(1)",
+              "Relentless"
+            ]
+          },
+          {
+            "nombre": "Espada Dentada de Kryll",
+            "alcance": "Melee",
+            "ataques": 4,
+            "reglas": [
+              "AP(2)",
+              "Deadly(3)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Hero",
+          "Fearless",
+          "Regeneration",
+          "Stealth"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "42-48",
+          "peana_mm": 40
+        }
+      },
+      {
+        "id": "locust_guardia_theron",
+        "nombre": "Guardia Theron",
+        "puntos": 110,
+        "rol": "Élite Táctica",
+        "stats": {
+          "calidad": "3+",
+          "defensa": "3+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Arco Explosivo (Torque Bow)",
+            "alcance": "30\"",
+            "ataques": 1,
+            "reglas": [
+              "AP(2)",
+              "Deadly(3)"
+            ]
+          },
+          {
+            "nombre": "Cuchillas Dobles",
+            "alcance": "Melee",
+            "ataques": 2,
+            "reglas": [
+              "AP(1)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Hero",
+          "Stealth"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "35-40",
+          "peana_mm": 40
+        }
+      },
+      {
+        "id": "locust_drone",
+        "nombre": "Drone Locust",
+        "puntos": 30,
+        "rol": "Infantería Básica",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Rifle Hammerburst",
+            "alcance": "24\"",
+            "ataques": 3,
+            "reglas": []
+          },
+          {
+            "nombre": "Garras / Culatazo",
+            "alcance": "Melee",
+            "ataques": 1,
+            "reglas": []
+          }
+        ],
+        "reglas_especiales": [],
+        "dimensiones_mini": {
+          "altura_mm": "32-35",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "locust_grenadier",
+        "nombre": "Granadero Locust",
+        "puntos": 40,
+        "rol": "Asalto Cercano",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Escopeta Gnasher",
+            "alcance": "12\"",
+            "ataques": 3,
+            "reglas": [
+              "AP(1)"
+            ]
+          },
+          {
+            "nombre": "Granada de Tinta / Fragmentación",
+            "alcance": "6\"",
+            "ataques": 1,
+            "reglas": [
+              "Blast(3)",
+              "Limited"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Furious"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "32-35",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "locust_sniper",
+        "nombre": "Francotirador Locust",
+        "puntos": 45,
+        "rol": "Apoyo a Larga Distancia",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Rifle Longshot",
+            "alcance": "36\"",
+            "ataques": 1,
+            "reglas": [
+              "AP(2)",
+              "Sniper"
+            ]
+          },
+          {
+            "nombre": "Pistola Boltok",
+            "alcance": "12\"",
+            "ataques": 1,
+            "reglas": [
+              "AP(1)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Stealth"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "32-35",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "locust_wretch",
+        "nombre": "Desgraciado (Wretch)",
+        "puntos": 25,
+        "rol": "Hostigador en Manada",
+        "stats": {
+          "calidad": "5+",
+          "defensa": "5+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Garras Afiladas",
+            "alcance": "Melee",
+            "ataques": 3,
+            "reglas": [
+              "Rending"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fast",
+          "Scout"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "20-25",
+          "peana_mm": 25
+        }
+      },
+      {
+        "id": "locust_boomer",
+        "nombre": "Boomer",
+        "puntos": 95,
+        "rol": "Artillería Pesada",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "3+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Lanzagranadas Boomshot",
+            "alcance": "24\"",
+            "ataques": 1,
+            "reglas": [
+              "Blast(3)",
+              "AP(1)"
+            ]
+          },
+          {
+            "nombre": "Golpe Pesado",
+            "alcance": "Melee",
+            "ataques": 2,
+            "reglas": [
+              "AP(1)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Slow"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "45-55",
+          "peana_mm": 40
+        }
+      },
+      {
+        "id": "locust_berserker",
+        "nombre": "Berserker",
+        "puntos": 195,
+        "rol": "Monstruo Imparable",
+        "stats": {
+          "calidad": "3+",
+          "defensa": "2+",
+          "tough": 6
+        },
+        "armas": [
+          {
+            "nombre": "Embestida Ciega",
+            "alcance": "Melee",
+            "ataques": 4,
+            "reglas": [
+              "AP(3)",
+              "Deadly(3)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fearless",
+          "Regeneration",
+          "Fast"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "65-85",
+          "peana_mm": 60
+        }
+      },
+      {
+        "id": "locust_corpser",
+        "nombre": "Corpser (Jefe de Escenario)",
+        "puntos": 320,
+        "rol": "Monstruo Gigante / Excavador",
+        "stats": {
+          "calidad": "3+",
+          "defensa": "2+",
+          "tough": 12
+        },
+        "armas": [
+          {
+            "nombre": "Patas Arácnidas Blindadas",
+            "alcance": "Melee",
+            "ataques": 6,
+            "reglas": [
+              "AP(3)",
+              "Impact(3)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fear(2)",
+          "Ambush",
+          "Tough(12)"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "90-110",
+          "peana_mm": 100
+        }
+      },
+      {
+        "id": "locust_kryll_swarm",
+        "nombre": "Enjambre de Kryll",
+        "puntos": 60,
+        "rol": "Peligro Ambiental / Hostigador",
+        "stats": {
+          "calidad": "5+",
+          "defensa": "6+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Mordiscos en Enjambre",
+            "alcance": "Melee",
+            "ataques": 6,
+            "reglas": [
+              "Rending"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Flying",
+          "Fast",
+          "Stealth"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "25-30",
+          "peana_mm": 40
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,681 @@
+{
+  "meta": {
+    "sistema_base": "Grimdark Future: Firefight (v3.6.0)",
+    "ambientacion": "Expansión Gears of War 2 y 3 (Operación Tormenta en la Hondonada / Pandemia Lambent)",
+    "escala_miniaturas": "32mm Heroic Scale",
+    "compatibilidad": "Compatible al 100% con el archivo base de Gears of War 1"
+  },
+  "nuevas_reglas_especiales": {
+    "Caster(X)": "Místico / Sacerdote: puede lanzar bendiciones o gritos de guerra (como curar heridas o potenciar aliados cercanos) al inicio de su activación.",
+    "Self-Destruct(X)": "Autodestrucción: al cargar y chocar con un enemigo (o al morir en cuerpo a cuerpo), la unidad explota causando un impacto con Blast(X) y se retira de la mesa.",
+    "Shield_Wall": "Muro de Escudo: otorga +1 adicional a la Defensa contra ataques frontales y bloquea línea de visión a aliados detrás.",
+    "Mutate": "Mutación Lambent: al perder su última herida, tira un dado; con 4+ explota causando 1 impacto con AP(2) a todas las unidades a 3\"."
+  },
+  "facciones": {
+    "CGO_Expansion": [
+      {
+        "id": "cgo_clayton_carmine",
+        "nombre": "Clayton Carmine ('Grub Killer')",
+        "puntos": 110,
+        "rol": "Héroe / Infantería Pesada",
+        "stats": {
+          "calidad": "3+",
+          "defensa": "2+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Ametralladora Mulcher",
+            "alcance": "24\"",
+            "ataques": 4,
+            "reglas": [
+              "AP(1)",
+              "Relentless"
+            ]
+          },
+          {
+            "nombre": "Golpe de Culata Pesada",
+            "alcance": "Melee",
+            "ataques": 2,
+            "reglas": [
+              "AP(1)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fearless",
+          "Slow"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "35-38",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "cgo_tai_kaliso",
+        "nombre": "Tai Kaliso",
+        "puntos": 105,
+        "rol": "Héroe / Maestro Cuerpo a Cuerpo",
+        "stats": {
+          "calidad": "3+",
+          "defensa": "3+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Escopeta Recortada",
+            "alcance": "8\"",
+            "ataques": 4,
+            "reglas": [
+              "AP(2)"
+            ]
+          },
+          {
+            "nombre": "Motosierra Lancer / Cuchillo",
+            "alcance": "Melee",
+            "ataques": 3,
+            "reglas": [
+              "AP(2)",
+              "Rending"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fearless",
+          "Furious",
+          "Fast"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "34-36",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "cgo_samantha_byrne",
+        "nombre": "Samantha Byrne",
+        "puntos": 85,
+        "rol": "Héroe / Exploradora de Flanco",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Rifle Retro Lancer",
+            "alcance": "18\"",
+            "ataques": 3,
+            "reglas": []
+          },
+          {
+            "nombre": "Bayoneta Retro (Carga)",
+            "alcance": "Melee",
+            "ataques": 2,
+            "reglas": [
+              "AP(2)",
+              "Impact(2)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Scout",
+          "Stealth",
+          "Fast"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "31-33",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "cgo_onyx_guard",
+        "nombre": "Guardia Ónice (Onyx Guard)",
+        "puntos": 55,
+        "rol": "Élite de la CGO",
+        "stats": {
+          "calidad": "3+",
+          "defensa": "3+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Rifle Lancer de Élite",
+            "alcance": "24\"",
+            "ataques": 2,
+            "reglas": [
+              "AP(1)"
+            ]
+          },
+          {
+            "nombre": "Granada Incendiaria",
+            "alcance": "6\"",
+            "ataques": 1,
+            "reglas": [
+              "Blast(3)",
+              "Limited"
+            ]
+          },
+          {
+            "nombre": "Motosierra Lancer",
+            "alcance": "Melee",
+            "ataques": 1,
+            "reglas": [
+              "AP(1)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fearless"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "33-35",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "cgo_gear_lanzallamas",
+        "nombre": "Gear Especialista Scorcher",
+        "puntos": 45,
+        "rol": "Limpieza de Coberturas",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Lanzallamas Scorcher",
+            "alcance": "12\"",
+            "ataques": 3,
+            "reglas": [
+              "Blast(3)",
+              "Rending"
+            ]
+          },
+          {
+            "nombre": "Golpe de Tanque",
+            "alcance": "Melee",
+            "ataques": 1,
+            "reglas": []
+          }
+        ],
+        "reglas_especiales": [],
+        "dimensiones_mini": {
+          "altura_mm": "32-35",
+          "peana_mm": 32
+        }
+      }
+    ],
+    "Horda_Locust_Expansion": [
+      {
+        "id": "locust_skorge",
+        "nombre": "Skorge (Sumo Sacerdote Kantus)",
+        "puntos": 215,
+        "rol": "Comandante / Asesino Ágil",
+        "stats": {
+          "calidad": "3+",
+          "defensa": "3+",
+          "tough": 6
+        },
+        "armas": [
+          {
+            "nombre": "Pistolas Gorgon Duales",
+            "alcance": "18\"",
+            "ataques": 4,
+            "reglas": [
+              "AP(1)"
+            ]
+          },
+          {
+            "nombre": "Bastón Doble Motosierra",
+            "alcance": "Melee",
+            "ataques": 5,
+            "reglas": [
+              "AP(3)",
+              "Rending"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Hero",
+          "Fast",
+          "Fearless",
+          "Caster(2)",
+          "Stealth"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "42-46",
+          "peana_mm": 40
+        }
+      },
+      {
+        "id": "locust_kantus",
+        "nombre": "Monje Kantus",
+        "puntos": 85,
+        "rol": "Soporte y Curación",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Pistola Gorgon",
+            "alcance": "18\"",
+            "ataques": 2,
+            "reglas": [
+              "AP(1)"
+            ]
+          },
+          {
+            "nombre": "Granada de Tinta Tóxica",
+            "alcance": "6\"",
+            "ataques": 1,
+            "reglas": [
+              "Blast(3)",
+              "Limited"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Caster(1)",
+          "Fast",
+          "Regeneration"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "36-40",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "locust_mauler",
+        "nombre": "Boomer Mauler (Escudo y Mangual)",
+        "puntos": 120,
+        "rol": "Tanque de Vanguardia",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "2+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Mangual Explosivo",
+            "alcance": "Melee",
+            "ataques": 3,
+            "reglas": [
+              "AP(2)",
+              "Blast(3)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Slow",
+          "Shield_Wall",
+          "Fearless"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "45-55",
+          "peana_mm": 40
+        }
+      },
+      {
+        "id": "locust_grinder",
+        "nombre": "Boomer Grinder",
+        "puntos": 110,
+        "rol": "Fuego de Supresión Pesado",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "3+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Ametralladora Mulcher",
+            "alcance": "24\"",
+            "ataques": 5,
+            "reglas": [
+              "AP(1)",
+              "Relentless"
+            ]
+          },
+          {
+            "nombre": "Golpe Pesado",
+            "alcance": "Melee",
+            "ataques": 2,
+            "reglas": [
+              "AP(1)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Slow"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "45-55",
+          "peana_mm": 40
+        }
+      },
+      {
+        "id": "locust_ticker",
+        "nombre": "Ticker (Bomba Viviente)",
+        "puntos": 20,
+        "rol": "Kamikaze Rápido",
+        "stats": {
+          "calidad": "5+",
+          "defensa": "6+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Carga de Imulsión",
+            "alcance": "Melee",
+            "ataques": 1,
+            "reglas": [
+              "AP(2)",
+              "Blast(3)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fast",
+          "Self-Destruct(3)",
+          "Scout"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "18-22",
+          "peana_mm": 25
+        }
+      },
+      {
+        "id": "locust_bloodmount",
+        "nombre": "Bloodmount (Bestia Blindada)",
+        "puntos": 135,
+        "rol": "Caballería Pesada / Choque",
+        "stats": {
+          "calidad": "3+",
+          "defensa": "3+",
+          "tough": 6
+        },
+        "armas": [
+          {
+            "nombre": "Garras y Fauces Gigantes",
+            "alcance": "Melee",
+            "ataques": 4,
+            "reglas": [
+              "AP(2)",
+              "Impact(3)"
+            ]
+          },
+          {
+            "nombre": "Jinete con Hammerburst",
+            "alcance": "24\"",
+            "ataques": 2,
+            "reglas": []
+          }
+        ],
+        "reglas_especiales": [
+          "Fast",
+          "Furious",
+          "Fear(1)"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "55-65",
+          "peana_mm": 60
+        }
+      }
+    ],
+    "Faccion_Lambent": [
+      {
+        "id": "lambent_drone",
+        "nombre": "Drone Lambent",
+        "puntos": 35,
+        "rol": "Infantería Mutante",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Rifle Hammerburst",
+            "alcance": "24\"",
+            "ataques": 3,
+            "reglas": []
+          },
+          {
+            "nombre": "Tentáculo Mutante",
+            "alcance": "Melee",
+            "ataques": 2,
+            "reglas": [
+              "Rending"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fearless",
+          "Mutate"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "32-36",
+          "peana_mm": 32
+        }
+      },
+      {
+        "id": "lambent_wretch",
+        "nombre": "Desgraciado Lambent",
+        "puntos": 30,
+        "rol": "Bomba Mutante Rápida",
+        "stats": {
+          "calidad": "5+",
+          "defensa": "5+",
+          "tough": 1
+        },
+        "armas": [
+          {
+            "nombre": "Garras Brillantes",
+            "alcance": "Melee",
+            "ataques": 3,
+            "reglas": [
+              "Rending"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fast",
+          "Self-Destruct(3)",
+          "Fearless"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "20-25",
+          "peana_mm": 25
+        }
+      },
+      {
+        "id": "lambent_drudge",
+        "nombre": "Drudge Lambent (Mutación de Cabeza)",
+        "puntos": 75,
+        "rol": "Amenaza Adaptable",
+        "stats": {
+          "calidad": "4+",
+          "defensa": "4+",
+          "tough": 3
+        },
+        "armas": [
+          {
+            "nombre": "Rayo de Imulsión (Cabeza)",
+            "alcance": "18\"",
+            "ataques": 2,
+            "reglas": [
+              "AP(2)"
+            ]
+          },
+          {
+            "nombre": "Brazos Extensibles",
+            "alcance": "Melee",
+            "ataques": 3,
+            "reglas": [
+              "AP(1)",
+              "Rending"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fearless",
+          "Regeneration",
+          "Mutate"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "36-42",
+          "peana_mm": 40
+        }
+      },
+      {
+        "id": "lambent_berserker",
+        "nombre": "Berserker Lambent (Jefe)",
+        "puntos": 240,
+        "rol": "Monstruo de Imulsión",
+        "stats": {
+          "calidad": "3+",
+          "defensa": "2+",
+          "tough": 6
+        },
+        "armas": [
+          {
+            "nombre": "Salto Devastador",
+            "alcance": "Melee",
+            "ataques": 4,
+            "reglas": [
+              "AP(3)",
+              "Deadly(3)",
+              "Impact(3)"
+            ]
+          },
+          {
+            "nombre": "Charco Tóxico de Imulsión",
+            "alcance": "6\"",
+            "ataques": 2,
+            "reglas": [
+              "Blast(3)",
+              "AP(2)"
+            ]
+          }
+        ],
+        "reglas_especiales": [
+          "Fast",
+          "Fearless",
+          "Regeneration",
+          "Mutate"
+        ],
+        "dimensiones_mini": {
+          "altura_mm": "70-90",
+          "peana_mm": 60
+        }
+      }
+    ]
+  },
+  "escenarios_expansion": [
+    {
+      "nombre": "La Hondonada (350 pts vs 350 pts)",
+      "descripcion": "Asalto táctico donde los Kantus curan a las tropas mientras los Maulers avanzan cubriendo el terreno.",
+      "CGO": [
+        {
+          "id": "cgo_clayton_carmine",
+          "cantidad": 1,
+          "subtotal": 110
+        },
+        {
+          "id": "cgo_tai_kaliso",
+          "cantidad": 1,
+          "subtotal": 105
+        },
+        {
+          "id": "cgo_onyx_guard",
+          "cantidad": 2,
+          "subtotal": 110
+        },
+        {
+          "id": "cgo_anthony_carmine",
+          "cantidad": 1,
+          "subtotal": 30
+        }
+      ],
+      "Locust": [
+        {
+          "id": "locust_mauler",
+          "cantidad": 1,
+          "subtotal": 120
+        },
+        {
+          "id": "locust_kantus",
+          "cantidad": 1,
+          "subtotal": 85
+        },
+        {
+          "id": "locust_ticker",
+          "cantidad": 3,
+          "subtotal": 60
+        },
+        {
+          "id": "locust_drone",
+          "cantidad": 3,
+          "subtotal": 90
+        }
+      ]
+    },
+    {
+      "nombre": "Batalla a Tres Bandos: Pandemia Lambent (250 pts por jugador)",
+      "descripcion": "CGO, Locust y Lambent luchan por el control de los suministros; las unidades Lambent explotan al morir.",
+      "CGO": [
+        {
+          "id": "cgo_samantha_byrne",
+          "cantidad": 1,
+          "subtotal": 85
+        },
+        {
+          "id": "cgo_onyx_guard",
+          "cantidad": 2,
+          "subtotal": 110
+        },
+        {
+          "id": "cgo_gear_lanzallamas",
+          "cantidad": 1,
+          "subtotal": 45
+        }
+      ],
+      "Locust": [
+        {
+          "id": "locust_kantus",
+          "cantidad": 1,
+          "subtotal": 85
+        },
+        {
+          "id": "locust_grinder",
+          "cantidad": 1,
+          "subtotal": 110
+        },
+        {
+          "id": "locust_ticker",
+          "cantidad": 2,
+          "subtotal": 40
+        }
+      ],
+      "Lambent": [
+        {
+          "id": "lambent_drudge",
+          "cantidad": 2,
+          "subtotal": 150
+        },
+        {
+          "id": "lambent_drone",
+          "cantidad": 2,
+          "subtotal": 70
+        },
+        {
+          "id": "lambent_wretch",
+          "cantidad": 1,
+          "subtotal": 30
+        }
+      ]
+    }
+  ]
+}

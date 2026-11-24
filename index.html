@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gears of War: Firefight, Wargame de Mesa 32mm (ES / EN)</title>
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta name="description" content="Wargame táctico de escaramuzas 32mm basado en Gears of War 1, 2 y 3 con sistema Grimdark Future: Firefight v3.6.0. Reglas, 33 unidades, constructor de escuadrón y escenarios." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ================= NAVIGATION ================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Gears of War: Firefight">
+        <svg class="brand-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M27 4h10l2 7.2a22 22 0 0 1 6.3 2.6l6.4-3.7 7.1 7.1-3.7 6.4A22 22 0 0 1 57.7 30l7.3 2v10l-7.3 2a22 22 0 0 1-2.6 6.3l3.7 6.4-7.1 7.1-6.4-3.7A22 22 0 0 1 39 62.7L37 64H27l-2-7.3a22 22 0 0 1-6.3-2.6l-6.4 3.7-7.1-7.1 3.7-6.4A22 22 0 0 1 6.3 38L0 36V26l6.3-2a22 22 0 0 1 2.6-6.3l-3.7-6.4 7.1-7.1 6.4 3.7A22 22 0 0 1 25 11.2L27 4Z" fill="currentColor" opacity="0.22"/>
+          <circle cx="32" cy="32" r="18" stroke="currentColor" stroke-width="3.5"/>
+          <path d="M24 27.5c0-4.4 3.6-8 8-8s8 3.6 8 8c0 3-1.6 5.6-4 7v3.5h-8v-3.5c-2.4-1.4-4-4-4-7Z" fill="currentColor"/>
+          <circle cx="29" cy="27.5" r="2" fill="var(--bg-deep)"/>
+          <circle cx="35" cy="27.5" r="2" fill="var(--bg-deep)"/>
+          <path d="M29 41h6v2.5h-6z" fill="currentColor"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">GEARS OF WAR</span>
+          <span class="brand-sub" data-i18n="brandSub">Firefight Wargame</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#rules" data-i18n="nav.rules">Reglas</a></li>
+          <li><a href="#units" data-i18n="nav.units">Unidades</a></li>
+          <li><a href="#builder" data-i18n="nav.builder">Escuadrón</a></li>
+          <li><a href="#scenarios" data-i18n="nav.scenarios">Escenarios</a></li>
+          <li><a href="#scale" data-i18n="nav.scale">Escala 32mm</a></li>
+          <li><a href="#glossary" data-i18n="nav.glossary">Glosario</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#builder" class="squad-pill" id="nav-squad-pill" title="Squad Points">
+          <span id="nav-squad-pts">0 pts</span>
+        </a>
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-badges">
+          <span class="badge badge--crimson" data-i18n="hero.badgeSystem">Grimdark Future: Firefight v3.6.0</span>
+          <span class="badge" data-i18n="hero.badgeScale">Escala Heroica 32mm</span>
+          <span class="badge" data-i18n="hero.badgeExp">GoW 1 + Expansión GoW 2 y 3</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="hero.titleTop">Gears of War</span>
+          <span class="hero-title-accent" data-i18n="hero.titleAccent">Firefight</span>
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Escaramuzas 32mm en Sera para CGO, Horda Locust y Lambent.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#units" class="btn btn--primary" data-i18n="hero.ctaUnits">Explorar Unidades</a>
+          <a href="#builder" class="btn btn--secondary" data-i18n="hero.ctaBuilder">Armar Escuadrón</a>
+          <a href="#rules" class="btn btn--ghost" data-i18n="hero.ctaRules">Ver Reglas Base</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-value">33</div>
+            <div class="hero-stat-label" data-i18n="hero.statUnits">Unidades</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">3</div>
+            <div class="hero-stat-label" data-i18n="hero.statFactions">Facciones</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">5</div>
+            <div class="hero-stat-label" data-i18n="hero.statScenarios">Escenarios</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">24</div>
+            <div class="hero-stat-label" data-i18n="hero.statRules">Reglas Especiales</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CORE RULES ================= -->
+    <section id="rules" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="rules.title">Reglas Base y Mecánicas</h2>
+          <p class="section-subtitle" data-i18n="rules.subtitle"></p>
+        </div>
+
+        <h3 class="subsection-title" data-i18n="rules.prepTitle">Preparación de la Mesa</h3>
+        <div class="prep-grid" id="prep-grid"></div>
+
+        <h3 class="subsection-title" data-i18n="rules.actionsTitle">Acciones por Activación</h3>
+        <div class="actions-grid" id="actions-grid"></div>
+
+        <div class="rules-split">
+          <div>
+            <h3 class="subsection-title" data-i18n="rules.mechanicsTitle">Mecánicas Fundamentales</h3>
+            <div class="mechanics-list" id="mechanics-list"></div>
+          </div>
+          <div>
+            <h3 class="subsection-title" data-i18n="rules.multiplayerTitle">Modos Multijugador y Horda</h3>
+            <div class="mp-box">
+              <div class="mp-tabs" id="mp-tabs" role="tablist">
+                <button type="button" class="mp-tab active" data-mp="twoVsTwo" data-i18n="rules.mpTabs.twoVsTwo">2 vs 2</button>
+                <button type="button" class="mp-tab" data-mp="ffa" data-i18n="rules.mpTabs.ffa">Todos contra Todos</button>
+                <button type="button" class="mp-tab" data-mp="horde" data-i18n="rules.mpTabs.horde">Horda Cooperativa</button>
+              </div>
+              <div class="mp-panel" id="mp-panel"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= UNITS & DATACARDS ================= -->
+    <section id="units" class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="units.title">Facciones y Unidades</h2>
+          <p class="section-subtitle" data-i18n="units.subtitle"></p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-group" id="faction-filters">
+            <button type="button" class="filter-btn active" data-faction="all" data-i18n="units.filterAll">Todas</button>
+            <button type="button" class="filter-btn" data-faction="cog" data-i18n="units.filterCog">Fuerzas CGO</button>
+            <button type="button" class="filter-btn" data-faction="locust" data-i18n="units.filterLocust">Horda Locust</button>
+            <button type="button" class="filter-btn" data-faction="lambent" data-i18n="units.filterLambent">Lambent</button>
+          </div>
+
+          <div class="search-sort-group">
+            <select id="era-filter" class="select-field" aria-label="Era filter">
+              <option value="all" data-i18n="units.eraAll">Todas las Eras</option>
+              <option value="base" data-i18n="units.eraBase">GoW 1 (Base)</option>
+              <option value="expansion" data-i18n="units.eraExpansion">GoW 2 y 3 (Expansión)</option>
+            </select>
+            <input type="search" id="unit-search" class="input-field search-input" placeholder="Buscar unidad..." />
+            <select id="unit-sort" class="select-field" aria-label="Sort units">
+              <option value="points-asc" data-i18n="units.sortPointsAsc">Puntos: Menor a Mayor</option>
+              <option value="points-desc" data-i18n="units.sortPointsDesc">Puntos: Mayor a Menor</option>
+              <option value="name" data-i18n="units.sortName">Nombre (A-Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <span id="units-count-label"></span>
+          <button type="button" class="btn btn--ghost btn--sm" id="reset-filters-btn" data-i18n="units.resetFilters">Limpiar filtros</button>
+        </div>
+
+        <div class="units-grid" id="units-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= SQUAD BUILDER ================= -->
+    <section id="builder" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="builder.title">Constructor de Escuadrón</h2>
+          <p class="section-subtitle" data-i18n="builder.subtitle"></p>
+        </div>
+
+        <div class="builder-layout">
+          <div class="builder-panel">
+            <div class="builder-controls">
+              <div>
+                <label for="builder-faction" class="field-label" data-i18n="builder.factionLabel">Facción</label>
+                <select id="builder-faction" class="select-field select-full">
+                  <option value="cog">Fuerzas CGO</option>
+                  <option value="locust">Horda Locust</option>
+                  <option value="lambent">Lambent</option>
+                </select>
+              </div>
+              <div>
+                <label for="builder-limit" class="field-label" data-i18n="builder.limitLabel">Límite de Puntos</label>
+                <select id="builder-limit" class="select-field select-full">
+                  <option value="250">250 pts</option>
+                  <option value="300" selected>300 pts</option>
+                  <option value="350">350 pts</option>
+                  <option value="500">500 pts</option>
+                  <option value="1000">1000 pts</option>
+                </select>
+              </div>
+            </div>
+
+            <h3 class="subsection-title" data-i18n="builder.availableTitle">Unidades Disponibles</h3>
+            <div class="builder-pool" id="builder-pool"></div>
+          </div>
+
+          <div class="builder-panel">
+            <h3 class="subsection-title" data-i18n="builder.rosterTitle">Tu Escuadrón Actual</h3>
+
+            <div class="budget-box">
+              <div class="budget-row">
+                <div>
+                  <span class="budget-pts" id="builder-total-pts">0</span>
+                  <span class="budget-limit-text"> / <span id="builder-limit-display">300</span> pts</span>
+                </div>
+                <span class="budget-status budget-status--ok" id="builder-status"></span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="builder-progress"></div>
+              </div>
+            </div>
+
+            <div class="roster-list" id="builder-roster"></div>
+
+            <div class="builder-actions">
+              <button type="button" class="btn btn--primary btn--sm" id="copy-roster-btn" data-i18n="builder.copyBtn">Copiar Lista</button>
+              <button type="button" class="btn btn--secondary btn--sm" id="print-roster-btn" data-i18n="builder.printBtn">Imprimir Tarjetas</button>
+              <button type="button" class="btn btn--ghost btn--sm" id="clear-roster-btn" data-i18n="builder.clearBtn">Vaciar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SCENARIOS ================= -->
+    <section id="scenarios" class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="scenarios.title">Listas Predefinidas</h2>
+          <p class="section-subtitle" data-i18n="scenarios.subtitle"></p>
+        </div>
+
+        <div class="scenarios-grid" id="scenarios-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= 32MM SCALE GUIDE ================= -->
+    <section id="scale" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="scale.title">Escala Heroica 32mm y Peanas</h2>
+          <p class="section-subtitle" data-i18n="scale.subtitle"></p>
+        </div>
+
+        <div class="scale-visual">
+          <h3 class="subsection-title" data-i18n="scale.visualTitle">Comparativa Proporcional de Peanas</h3>
+          <div class="scale-circles" id="scale-circles"></div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="scale-table">
+            <thead>
+              <tr>
+                <th data-i18n="scale.colType">Tipo de Unidad (Ejemplos)</th>
+                <th data-i18n="scale.colBase">Ancho de Base (Peana)</th>
+                <th data-i18n="scale.colHeight">Alto de la Figura</th>
+              </tr>
+            </thead>
+            <tbody id="scale-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GLOSSARY ================= -->
+    <section id="glossary" class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="glossary.title">Glosario de Reglas Especiales</h2>
+          <p class="section-subtitle" data-i18n="glossary.subtitle"></p>
+        </div>
+
+        <div class="glossary-controls">
+          <div class="filter-group" id="glossary-filters">
+            <button type="button" class="filter-btn active" data-gera="all" data-i18n="glossary.filterAll">Todas (24)</button>
+            <button type="button" class="filter-btn" data-gera="base" data-i18n="glossary.filterBase">Base GoW 1 (20)</button>
+            <button type="button" class="filter-btn" data-gera="expansion" data-i18n="glossary.filterExp">Expansión GoW 2 y 3 (4)</button>
+          </div>
+          <input type="search" id="glossary-search" class="input-field search-input" placeholder="Filtrar regla..." />
+        </div>
+
+        <div class="glossary-grid" id="glossary-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand">
+            <svg class="brand-icon brand-icon--sm" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <circle cx="32" cy="32" r="18" stroke="currentColor" stroke-width="3.5"/>
+              <path d="M24 27.5c0-4.4 3.6-8 8-8s8 3.6 8 8c0 3-1.6 5.6-4 7v3.5h-8v-3.5c-2.4-1.4-4-4-4-7Z" fill="currentColor"/>
+            </svg>
+            <div class="brand-text">
+              <span class="brand-title">GEARS OF WAR: FIREFIGHT</span>
+              <span class="brand-sub">Grimdark Future v3.6.0</span>
+            </div>
+          </div>
+          <p class="footer-disclaimer" data-i18n="footer.disclaimer"></p>
+        </div>
+
+        <div class="footer-downloads">
+          <h3 data-i18n="footer.downloadsTitle">Archivos Fuente del Proyecto</h3>
+          <div class="download-links">
+            <a class="download-link" href="gears_of_war_1_firefight_rules.json" download><span data-i18n="footer.fileBase">Reglas Base GoW 1 (JSON)</span></a>
+            <a class="download-link" href="gears_of_war_2_3_expansion.json" download><span data-i18n="footer.fileExp">Expansión GoW 2 y 3 (JSON)</span></a>
+            <a class="download-link" href="sizes.md" download><span data-i18n="footer.fileSizes">Guía de Tamaños (MD)</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <ul class="footer-meta-list">
+          <li data-i18n="footer.metaTabletop">Listo para mesa</li>
+          <li data-i18n="footer.metaStatic">Sin backend</li>
+          <li data-i18n="footer.metaLang">Bilingüe ES y EN</li>
+        </ul>
+        <span>32mm Heroic Scale, Sera</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= RULE INSPECTOR MODAL ================= -->
+  <div class="modal-backdrop" id="rule-modal" role="dialog" aria-modal="true" aria-labelledby="modal-rule-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 class="modal-title" id="modal-rule-title"></h3>
+        <span class="era-tag" id="modal-rule-era"></span>
+      </div>
+      <p class="modal-body" id="modal-rule-desc"></p>
+      <button type="button" class="btn btn--secondary btn--sm" id="modal-close-btn" data-i18n="modal.close">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- ================= TOAST NOTIFICATION ================= -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ================= PRINT SHEET ================= -->
+  <div class="print-sheet" id="print-sheet"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/domain.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
