@@ -870,6 +870,43 @@ select:disabled {
 .datacard--locust { border-top: 3px solid var(--locust); }
 .datacard--lambent { border-top: 3px solid var(--lambent); }
 
+.datacard-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.datacard-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 18%;
+  display: block;
+}
+
+.pool-lead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.pool-thumb {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  object-position: 50% 18%;
+  flex-shrink: 0;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-card);
+  display: block;
+}
+
 .datacard-head {
   padding: 16px 20px 12px;
   display: flex;

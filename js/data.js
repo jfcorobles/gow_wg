@@ -610,6 +610,7 @@ const GOW_DATA = {
     // ================= COG — BASE (GoW 1) =================
     {
       id: "cgo_marcus_fenix",
+      image: "assets/units/cgo_marcus_fenix.webp",
       faction: "cog",
       era: "base",
       points: 115,
@@ -625,6 +626,7 @@ const GOW_DATA = {
     },
     {
       id: "cgo_dominic_santiago",
+      image: "assets/units/cgo_dominic_santiago.webp",
       faction: "cog",
       era: "base",
       points: 95,
@@ -640,6 +642,7 @@ const GOW_DATA = {
     },
     {
       id: "cgo_augustus_cole",
+      image: "assets/units/cgo_augustus_cole.webp",
       faction: "cog",
       era: "base",
       points: 100,
@@ -655,6 +658,7 @@ const GOW_DATA = {
     },
     {
       id: "cgo_damon_baird",
+      image: "assets/units/cgo_damon_baird.webp",
       faction: "cog",
       era: "base",
       points: 95,
@@ -671,6 +675,7 @@ const GOW_DATA = {
     },
     {
       id: "cgo_anthony_carmine",
+      image: "assets/units/cgo_anthony_carmine.webp",
       faction: "cog",
       era: "base",
       points: 30,
@@ -686,6 +691,7 @@ const GOW_DATA = {
     },
     {
       id: "cgo_gear_francotirador",
+      image: "assets/units/cgo_gear_francotirador.webp",
       faction: "cog",
       era: "base",
       points: 45,
@@ -701,6 +707,7 @@ const GOW_DATA = {
     },
     {
       id: "cgo_gear_granadero",
+      image: "assets/units/cgo_gear_granadero.webp",
       faction: "cog",
       era: "base",
       points: 40,
@@ -716,6 +723,7 @@ const GOW_DATA = {
     },
     {
       id: "cgo_martillo_alba",
+      image: "assets/units/cgo_martillo_alba.webp",
       faction: "cog",
       era: "base",
       points: 65,
@@ -733,6 +741,7 @@ const GOW_DATA = {
     // ================= COG — EXPANSION (GoW 2 & 3) =================
     {
       id: "cgo_clayton_carmine",
+      image: "assets/units/cgo_clayton_carmine.webp",
       faction: "cog",
       era: "expansion",
       points: 110,
@@ -748,6 +757,7 @@ const GOW_DATA = {
     },
     {
       id: "cgo_tai_kaliso",
+      image: "assets/units/cgo_tai_kaliso.webp",
       faction: "cog",
       era: "expansion",
       points: 105,
@@ -763,6 +773,7 @@ const GOW_DATA = {
     },
     {
       id: "cgo_samantha_byrne",
+      image: "assets/units/cgo_samantha_byrne.webp",
       faction: "cog",
       era: "expansion",
       points: 85,
@@ -778,6 +789,7 @@ const GOW_DATA = {
     },
     {
       id: "cgo_onyx_guard",
+      image: "assets/units/cgo_onyx_guard.webp",
       faction: "cog",
       era: "expansion",
       points: 55,
@@ -794,6 +806,7 @@ const GOW_DATA = {
     },
     {
       id: "cgo_gear_lanzallamas",
+      image: "assets/units/cgo_gear_lanzallamas.webp",
       faction: "cog",
       era: "expansion",
       points: 45,
@@ -811,6 +824,7 @@ const GOW_DATA = {
     // ================= LOCUST — BASE (GoW 1) =================
     {
       id: "locust_general_raam",
+      image: "assets/units/locust_general_raam.webp",
       faction: "locust",
       era: "base",
       points: 230,
@@ -826,6 +840,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_guardia_theron",
+      image: "assets/units/locust_guardia_theron.webp",
       faction: "locust",
       era: "base",
       points: 110,
@@ -841,6 +856,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_drone",
+      image: "assets/units/locust_drone.webp",
       faction: "locust",
       era: "base",
       points: 30,
@@ -856,6 +872,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_grenadier",
+      image: "assets/units/locust_grenadier.webp",
       faction: "locust",
       era: "base",
       points: 40,
@@ -871,6 +888,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_sniper",
+      image: "assets/units/locust_sniper.webp",
       faction: "locust",
       era: "base",
       points: 45,
@@ -886,6 +904,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_wretch",
+      image: "assets/units/locust_wretch.webp",
       faction: "locust",
       era: "base",
       points: 25,
@@ -900,6 +919,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_boomer",
+      image: "assets/units/locust_boomer.webp",
       faction: "locust",
       era: "base",
       points: 95,
@@ -915,6 +935,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_berserker",
+      image: "assets/units/locust_berserker.webp",
       faction: "locust",
       era: "base",
       points: 195,
@@ -929,6 +950,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_corpser",
+      image: "assets/units/locust_corpser.webp",
       faction: "locust",
       era: "base",
       points: 320,
@@ -943,6 +965,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_kryll_swarm",
+      image: "assets/units/locust_kryll_swarm.webp",
       faction: "locust",
       era: "base",
       points: 60,
@@ -959,6 +982,7 @@ const GOW_DATA = {
     // ================= LOCUST — EXPANSION (GoW 2 & 3) =================
     {
       id: "locust_skorge",
+      image: "assets/units/locust_skorge.webp",
       faction: "locust",
       era: "expansion",
       points: 215,
@@ -974,6 +998,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_kantus",
+      image: "assets/units/locust_kantus.webp",
       faction: "locust",
       era: "expansion",
       points: 85,
@@ -989,6 +1014,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_mauler",
+      image: "assets/units/locust_mauler.webp",
       faction: "locust",
       era: "expansion",
       points: 120,
@@ -1003,6 +1029,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_grinder",
+      image: "assets/units/locust_grinder.webp",
       faction: "locust",
       era: "expansion",
       points: 110,
@@ -1018,6 +1045,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_ticker",
+      image: "assets/units/locust_ticker.webp",
       faction: "locust",
       era: "expansion",
       points: 20,
@@ -1032,6 +1060,7 @@ const GOW_DATA = {
     },
     {
       id: "locust_bloodmount",
+      image: "assets/units/locust_bloodmount.webp",
       faction: "locust",
       era: "expansion",
       points: 135,
@@ -1049,6 +1078,7 @@ const GOW_DATA = {
     // ================= LAMBENT — EXPANSION (GoW 2 & 3) =================
     {
       id: "lambent_drone",
+      image: "assets/units/lambent_drone.webp",
       faction: "lambent",
       era: "expansion",
       points: 35,
@@ -1064,6 +1094,7 @@ const GOW_DATA = {
     },
     {
       id: "lambent_wretch",
+      image: "assets/units/lambent_wretch.webp",
       faction: "lambent",
       era: "expansion",
       points: 30,
@@ -1078,6 +1109,7 @@ const GOW_DATA = {
     },
     {
       id: "lambent_drudge",
+      image: "assets/units/lambent_drudge.webp",
       faction: "lambent",
       era: "expansion",
       points: 75,
@@ -1093,6 +1125,7 @@ const GOW_DATA = {
     },
     {
       id: "lambent_berserker",
+      image: "assets/units/lambent_berserker.webp",
       faction: "lambent",
       era: "expansion",
       points: 240,

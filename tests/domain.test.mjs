@@ -1,8 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
 import { createRequire } from "node:module";
+import { fileURLToPath } from "node:url";
 
 const require = createRequire(import.meta.url);
+const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const data = require("../js/data.js");
 const domain = require("../js/domain.js");
 const { createI18n } = require("../js/i18n.js");
@@ -33,6 +37,10 @@ test("Dataset integrity: 33 units, 5 scenarios, 24 glossary rules, zero broken r
   }
 
   for (const unit of data.units) {
+    assert.ok(unit.image, `Missing image field on unit ${unit.id}`);
+    const imgPath = path.join(rootDir, unit.image);
+    assert.ok(fs.existsSync(imgPath), `Missing image file on disk: ${unit.image}`);
+    assert.ok(fs.statSync(imgPath).size > 1000, `Image file looks empty/corrupt: ${unit.image}`);
     const allRules = [...unit.specialRules, ...unit.weapons.flatMap((w) => w.rules)];
     for (const rule of allRules) {
       assert.ok(

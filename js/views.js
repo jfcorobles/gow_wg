@@ -222,6 +222,9 @@
 
           return `
           <article class="datacard datacard--${u.faction}">
+            <div class="datacard-media">
+              <img src="${escapeHtml(u.image)}" alt="${escapeHtml(u.name[lang])}" loading="lazy" decoding="async" />
+            </div>
             <div class="datacard-head">
               <div>
                 <div class="datacard-meta-row">
@@ -288,9 +291,12 @@
         .map(
           (u) => `
         <div class="pool-item">
-          <div class="pool-info">
-            <div class="pool-name">${escapeHtml(u.name[lang])}</div>
-            <div class="pool-sub">${u.points} pts | Q${u.stats.quality} D${u.stats.defense} T${u.stats.tough}</div>
+          <div class="pool-lead">
+            <img class="pool-thumb" src="${escapeHtml(u.image)}" alt="${escapeHtml(u.name[lang])}" loading="lazy" decoding="async" />
+            <div class="pool-info">
+              <div class="pool-name">${escapeHtml(u.name[lang])}</div>
+              <div class="pool-sub">${u.points} pts | Q${u.stats.quality} D${u.stats.defense} T${u.stats.tough}</div>
+            </div>
           </div>
           <button type="button" class="btn btn--secondary btn--sm" data-pool-add="${u.id}">+</button>
         </div>`
@@ -331,9 +337,12 @@
           if (!u) return "";
           return `
           <div class="roster-row">
-            <div class="pool-info">
-              <div class="pool-name">${escapeHtml(u.name[lang])}</div>
-              <div class="pool-sub"><span class="faction-tag faction-tag--${u.faction} tag-inline">${escapeHtml(factionLabel(u.faction))}</span> ${u.points * item.qty} pts</div>
+            <div class="pool-lead">
+              <img class="pool-thumb" src="${escapeHtml(u.image)}" alt="${escapeHtml(u.name[lang])}" loading="lazy" decoding="async" />
+              <div class="pool-info">
+                <div class="pool-name">${escapeHtml(u.name[lang])}</div>
+                <div class="pool-sub"><span class="faction-tag faction-tag--${u.faction} tag-inline">${escapeHtml(factionLabel(u.faction))}</span> ${u.points * item.qty} pts</div>
+              </div>
             </div>
             <div class="qty-controls">
               <button type="button" class="qty-btn" data-qty-minus="${u.id}" aria-label="Decrease">-</button>
