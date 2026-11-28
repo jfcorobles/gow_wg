@@ -65,6 +65,14 @@ test("Domain: filterAndSortUnits filters by faction, era, query and applies sort
 
   const snipers = domain.filterAndSortUnits(data.units, { query: "Longshot", lang: "en" });
   assert.equal(snipers.length, 2);
+
+  const gow1 = domain.filterAndSortUnits(data.units, { era: "gow1", lang: "en" });
+  const gow2 = domain.filterAndSortUnits(data.units, { era: "gow2", lang: "en" });
+  const gow3 = domain.filterAndSortUnits(data.units, { era: "gow3", lang: "en" });
+  assert.equal(gow1.length, 18);
+  assert.equal(gow2.length, 8);
+  assert.equal(gow3.length, 7);
+  assert.equal(gow1.length + gow2.length + gow3.length, data.units.length);
 });
 
 test("Domain: glossary rule normalization resolves parameterized rules", () => {

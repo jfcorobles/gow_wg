@@ -24,7 +24,7 @@ const GOW_DATA = {
       hero: {
         badgeSystem: "Grimdark Future: Firefight v3.6.0",
         badgeScale: "Escala Heroica 32mm",
-        badgeExp: "GoW 1 + Expansión GoW 2 y 3",
+        badgeExp: "Gears of War 1, 2 y 3",
         titleTop: "Gears of War",
         titleAccent: "Firefight",
         subtitle:
@@ -72,8 +72,9 @@ const GOW_DATA = {
         filterLocust: "Horda Locust",
         filterLambent: "Lambent",
         eraAll: "Todas las Eras",
-        eraBase: "GoW 1 (Base)",
-        eraExpansion: "GoW 2 & 3 (Expansión)",
+        eraGow1: "Gears of War 1",
+        eraGow2: "Gears of War 2",
+        eraGow3: "Gears of War 3",
         searchPlaceholder: "Buscar unidad, arma o regla (ej. Lancer, Sniper, Boomer)...",
         sortPointsAsc: "Puntos: Menor a Mayor",
         sortPointsDesc: "Puntos: Mayor a Menor",
@@ -95,8 +96,9 @@ const GOW_DATA = {
         heightLabel: "Altura",
         addToSquad: "+ Añadir al Escuadrón",
         addedFeedback: "Añadido",
-        eraBadgeBase: "GoW 1",
-        eraBadgeExp: "Exp. 2 & 3"
+        eraBadgeGow1: "GoW 1",
+        eraBadgeGow2: "GoW 2",
+        eraBadgeGow3: "GoW 3"
       },
       builder: {
         kicker: "CENTRO DE MANDO TÁCTICO",
@@ -142,11 +144,12 @@ const GOW_DATA = {
         kicker: "REFERENCIA RÁPIDA DE COMBATE",
         title: "Glosario de Reglas Especiales",
         subtitle:
-          "Todas las 24 reglas especiales del juego base y la expansión de Gears of War 2 y 3 en un solo lugar.",
+          "Todas las 24 reglas especiales de Gears of War 1, 2 y 3 en un solo lugar.",
         searchPlaceholder: "Filtrar regla especial (ej. Blast, AP, Ambush, Mutate)...",
         filterAll: "Todas (24)",
-        filterBase: "Base GoW 1 (20)",
-        filterExp: "Expansión GoW 2 & 3 (4)",
+        filterGow1: "GoW 1 (20)",
+        filterGow2: "GoW 2 (3)",
+        filterGow3: "GoW 3 (1)",
         noResults: "No hay reglas que coincidan con tu búsqueda."
       },
       footer: {
@@ -180,7 +183,7 @@ const GOW_DATA = {
       hero: {
         badgeSystem: "Grimdark Future: Firefight v3.6.0",
         badgeScale: "32mm Heroic Scale",
-        badgeExp: "GoW 1 + GoW 2 & 3 Expansion",
+        badgeExp: "Gears of War 1, 2 & 3",
         titleTop: "Gears of War",
         titleAccent: "Firefight",
         subtitle:
@@ -228,8 +231,9 @@ const GOW_DATA = {
         filterLocust: "Locust Horde",
         filterLambent: "Lambent",
         eraAll: "All Eras",
-        eraBase: "GoW 1 (Base)",
-        eraExpansion: "GoW 2 & 3 (Expansion)",
+        eraGow1: "Gears of War 1",
+        eraGow2: "Gears of War 2",
+        eraGow3: "Gears of War 3",
         searchPlaceholder: "Search unit, weapon, or rule (e.g. Lancer, Sniper, Boomer)...",
         sortPointsAsc: "Points: Low to High",
         sortPointsDesc: "Points: High to Low",
@@ -251,8 +255,9 @@ const GOW_DATA = {
         heightLabel: "Height",
         addToSquad: "+ Add to Squad",
         addedFeedback: "Added",
-        eraBadgeBase: "GoW 1",
-        eraBadgeExp: "Exp. 2 & 3"
+        eraBadgeGow1: "GoW 1",
+        eraBadgeGow2: "GoW 2",
+        eraBadgeGow3: "GoW 3"
       },
       builder: {
         kicker: "TACTICAL COMMAND CENTER",
@@ -298,11 +303,12 @@ const GOW_DATA = {
         kicker: "COMBAT QUICK REFERENCE",
         title: "Special Rules Glossary",
         subtitle:
-          "All 24 special rules from the base game and the Gears of War 2 & 3 expansion in one searchable index.",
+          "All 24 special rules across Gears of War 1, 2, and 3 in one searchable index.",
         searchPlaceholder: "Filter special rule (e.g. Blast, AP, Ambush, Mutate)...",
         filterAll: "All (24)",
-        filterBase: "Base GoW 1 (20)",
-        filterExp: "Expansion GoW 2 & 3 (4)",
+        filterGow1: "GoW 1 (20)",
+        filterGow2: "GoW 2 (3)",
+        filterGow3: "GoW 3 (1)",
         noResults: "No special rules match your search."
       },
       footer: {
@@ -462,145 +468,145 @@ const GOW_DATA = {
   glossary: [
     {
       key: "Ambush",
-      era: "base",
+      era: "gow1",
       es: "Puede desplegarse en cualquier punto a más de 9\" de enemigos después del turno 1 (simula agujeros de emergencia Locust).",
       en: "May deploy anywhere over 9\" away from enemies after round 1 (simulates Locust Emergence Holes)."
     },
     {
       key: "AP(X)",
-      era: "base",
+      era: "gow1",
       es: "Perforación de armadura: resta X a la tirada de Defensa del objetivo.",
       en: "Armor Piercing: subtracts X from the target's Defense rolls."
     },
     {
       key: "Blast(X)",
-      era: "base",
+      era: "gow1",
       es: "Explosivo: multiplica los impactos por X (hasta el número de miniaturas en la unidad objetivo) e ignora cobertura.",
       en: "Explosive: multiplies hits by X (up to the number of models in the target unit) and ignores cover."
     },
     {
       key: "Deadly(X)",
-      era: "base",
+      era: "gow1",
       es: "Letal: cada herida no salvada se multiplica por X (ideal contra unidades con Tough).",
       en: "Lethal: each unsaved wound is multiplied by X (ideal against high-Tough targets)."
     },
     {
       key: "Fast",
-      era: "base",
+      era: "gow1",
       es: "Rápido: mueve 8\" al Avanzar y 16\" al Correr o Cargar.",
       en: "Moves 8\" when using Advance and 16\" when using Rush or Charge."
     },
     {
       key: "Fear(X)",
-      era: "base",
+      era: "gow1",
       es: "Miedo: cuenta como haber hecho +X heridas adicionales al calcular quién ganó el combate cuerpo a cuerpo.",
       en: "Counts as having dealt +X extra wounds when determining who won a melee combat."
     },
     {
       key: "Fearless",
-      era: "base",
+      era: "gow1",
       es: "Sin miedo: puede repetir tiradas de moral fallidas.",
       en: "May re-roll failed morale tests."
     },
     {
       key: "Flying",
-      era: "base",
+      era: "gow1",
       es: "Volador: ignora terreno difícil y obstáculos al moverse.",
       en: "Ignores difficult terrain and obstacles while moving."
     },
     {
       key: "Furious",
-      era: "base",
+      era: "gow1",
       es: "Furioso: recibe +1 ataque en cuerpo a cuerpo cuando realiza una acción de Carga.",
       en: "Gains +1 melee attack when performing a Charge action."
     },
     {
       key: "Hero",
-      era: "base",
+      era: "gow1",
       es: "Héroe: las unidades amigas a 12\" o menos pueden usar el valor de Calidad de este personaje para chequeos de moral.",
       en: "Friendly units within 12\" may use this character's Quality value for morale tests."
     },
     {
       key: "Impact(X)",
-      era: "base",
+      era: "gow1",
       es: "Impacto: causa X impactos automáticos al chocar en una acción de Carga.",
       en: "Deals X automatic hits upon making contact during a Charge action."
     },
     {
       key: "Limited",
-      era: "base",
+      era: "gow1",
       es: "Limitado: el arma solo puede usarse una vez por partida (ej. granadas o Martillo del Alba).",
       en: "This weapon may only be used once per game (e.g. grenades or Hammer of Dawn)."
     },
     {
       key: "Regeneration",
-      era: "base",
+      era: "gow1",
       es: "Regeneración: al recibir una herida, tira un dado extra; con 5+ ignora ese daño.",
       en: "Whenever taking a wound, roll an extra die; on a 5+ that wound is ignored."
     },
     {
       key: "Relentless",
-      era: "base",
+      era: "gow1",
       es: "Implacable: obtiene +1 ataque adicional cuando dispara usando la acción Mantener posición (Hold).",
       en: "Gains +1 extra attack when shooting as part of a Hold action."
     },
     {
       key: "Rending",
-      era: "base",
+      era: "gow1",
       es: "Desgarrador: los resultados de 6 al impactar obtienen AP(4) automático e ignoran Regeneración.",
       en: "Unmodified hit rolls of 6 automatically gain AP(4) and ignore Regeneration."
     },
     {
       key: "Scout",
-      era: "base",
+      era: "gow1",
       es: "Explorador: tras desplegar todos, puede moverse 12\" gratis antes de empezar la ronda 1.",
       en: "After all units deploy, may make a free 12\" move before round 1 begins."
     },
     {
       key: "Slow",
-      era: "base",
+      era: "gow1",
       es: "Lento: solo mueve 4\" al Avanzar y 8\" al Correr o Cargar.",
       en: "Moves only 4\" when Advancing and 8\" when Rushing or Charging."
     },
     {
       key: "Sniper",
-      era: "base",
+      era: "gow1",
       es: "Francotirador: dispara a Calidad 2+, ignora cobertura y el atacante elige exactamente qué miniatura del grupo recibe el tiro.",
       en: "Shoots at Quality 2+, ignores cover, and the attacker chooses which exact model in the unit takes the hit."
     },
     {
       key: "Stealth",
-      era: "base",
+      era: "gow1",
       es: "Sigilo: los enemigos sufren -1 para impactarle con disparos realizados a más de 12\" de distancia.",
       en: "Enemies suffer -1 to hit when shooting at this unit from over 12\" away."
     },
     {
       key: "Tough(X)",
-      era: "base",
+      era: "gow1",
       es: "Resistencia: necesita recibir X heridas acumuladas para ser eliminado de la mesa.",
       en: "Must accumulate X wounds before being removed from the table."
     },
     {
       key: "Caster(X)",
-      era: "expansion",
+      era: "gow2",
       es: "Místico / Sacerdote: puede lanzar bendiciones o gritos de guerra (como curar heridas o potenciar aliados cercanos) al inicio de su activación.",
       en: "Mystic / Priest: may cast blessings or war cries (such as healing wounds or buffing nearby allies) at the start of its activation."
     },
     {
       key: "Self-Destruct(X)",
-      era: "expansion",
+      era: "gow2",
       es: "Autodestrucción: al cargar y chocar con un enemigo (o al morir en cuerpo a cuerpo), la unidad explota causando un impacto con Blast(X) y se retira de la mesa.",
       en: "Upon charging into an enemy (or dying in melee), the unit detonates dealing a Blast(X) hit and is removed from play."
     },
     {
       key: "Shield_Wall",
-      era: "expansion",
+      era: "gow2",
       es: "Muro de Escudo: otorga +1 adicional a la Defensa contra ataques frontales y bloquea línea de visión a aliados detrás.",
       en: "Grants an additional +1 Defense against frontal attacks and blocks line of sight to friendly models behind it."
     },
     {
       key: "Mutate",
-      era: "expansion",
+      era: "gow3",
       es: "Mutación Lambent: al perder su última herida, tira un dado; con 4+ explota causando 1 impacto con AP(2) a todas las unidades a 3\".",
       en: "Lambent Mutation: when losing its final wound, roll a die; on a 4+ it explodes dealing 1 AP(2) hit to every unit within 3\"."
     }
@@ -612,7 +618,7 @@ const GOW_DATA = {
       id: "cgo_marcus_fenix",
       image: "assets/units/cgo_marcus_fenix.webp",
       faction: "cog",
-      era: "base",
+      era: "gow1",
       points: 115,
       name: { es: "Marcus Fenix", en: "Marcus Fenix" },
       role: { es: "Héroe / Líder de Escuadrón", en: "Hero / Squad Leader" },
@@ -628,7 +634,7 @@ const GOW_DATA = {
       id: "cgo_dominic_santiago",
       image: "assets/units/cgo_dominic_santiago.webp",
       faction: "cog",
-      era: "base",
+      era: "gow1",
       points: 95,
       name: { es: "Dominic Santiago", en: "Dominic Santiago" },
       role: { es: "Héroe / Especialista de Asalto", en: "Hero / Assault Specialist" },
@@ -644,7 +650,7 @@ const GOW_DATA = {
       id: "cgo_augustus_cole",
       image: "assets/units/cgo_augustus_cole.webp",
       faction: "cog",
-      era: "base",
+      era: "gow1",
       points: 100,
       name: { es: "Augustus 'Cole Train' Cole", en: "Augustus 'Cole Train' Cole" },
       role: { es: "Héroe / Choque y Supresión", en: "Hero / Shock & Suppression" },
@@ -660,7 +666,7 @@ const GOW_DATA = {
       id: "cgo_damon_baird",
       image: "assets/units/cgo_damon_baird.webp",
       faction: "cog",
-      era: "base",
+      era: "gow1",
       points: 95,
       name: { es: "Damon Baird", en: "Damon Baird" },
       role: { es: "Héroe / Ingeniero Táctico", en: "Hero / Tactical Engineer" },
@@ -677,7 +683,7 @@ const GOW_DATA = {
       id: "cgo_anthony_carmine",
       image: "assets/units/cgo_anthony_carmine.webp",
       faction: "cog",
-      era: "base",
+      era: "gow1",
       points: 30,
       name: { es: "Gear Estándar / Anthony Carmine", en: "Standard Gear / Anthony Carmine" },
       role: { es: "Infantería de Línea", en: "Line Infantry" },
@@ -693,7 +699,7 @@ const GOW_DATA = {
       id: "cgo_gear_francotirador",
       image: "assets/units/cgo_gear_francotirador.webp",
       faction: "cog",
-      era: "base",
+      era: "gow1",
       points: 45,
       name: { es: "Gear Francotirador", en: "COG Gear Sniper" },
       role: { es: "Apoyo a Larga Distancia", en: "Long-Range Support" },
@@ -709,7 +715,7 @@ const GOW_DATA = {
       id: "cgo_gear_granadero",
       image: "assets/units/cgo_gear_granadero.webp",
       faction: "cog",
-      era: "base",
+      era: "gow1",
       points: 40,
       name: { es: "Gear Granadero / Demoliciones", en: "COG Gear Grenadier / Demo" },
       role: { es: "Asalto y Control de Área", en: "Assault & Area Denial" },
@@ -725,7 +731,7 @@ const GOW_DATA = {
       id: "cgo_martillo_alba",
       image: "assets/units/cgo_martillo_alba.webp",
       faction: "cog",
-      era: "base",
+      era: "gow1",
       points: 65,
       name: { es: "Operador del Martillo del Alba", en: "Hammer of Dawn Operator" },
       role: { es: "Artillería Orbital (Antimonstruos)", en: "Orbital Artillery (Anti-Monster)" },
@@ -743,7 +749,7 @@ const GOW_DATA = {
       id: "cgo_clayton_carmine",
       image: "assets/units/cgo_clayton_carmine.webp",
       faction: "cog",
-      era: "expansion",
+      era: "gow3",
       points: 110,
       name: { es: "Clayton Carmine ('Grub Killer')", en: "Clayton Carmine ('Grub Killer')" },
       role: { es: "Héroe / Infantería Pesada", en: "Hero / Heavy Infantry" },
@@ -759,7 +765,7 @@ const GOW_DATA = {
       id: "cgo_tai_kaliso",
       image: "assets/units/cgo_tai_kaliso.webp",
       faction: "cog",
-      era: "expansion",
+      era: "gow2",
       points: 105,
       name: { es: "Tai Kaliso", en: "Tai Kaliso" },
       role: { es: "Héroe / Maestro Cuerpo a Cuerpo", en: "Hero / Melee Master" },
@@ -775,7 +781,7 @@ const GOW_DATA = {
       id: "cgo_samantha_byrne",
       image: "assets/units/cgo_samantha_byrne.webp",
       faction: "cog",
-      era: "expansion",
+      era: "gow3",
       points: 85,
       name: { es: "Samantha Byrne", en: "Samantha Byrne" },
       role: { es: "Héroe / Exploradora de Flanco", en: "Hero / Flank Scout" },
@@ -791,7 +797,7 @@ const GOW_DATA = {
       id: "cgo_onyx_guard",
       image: "assets/units/cgo_onyx_guard.webp",
       faction: "cog",
-      era: "expansion",
+      era: "gow3",
       points: 55,
       name: { es: "Guardia Ónice (Onyx Guard)", en: "Onyx Guard" },
       role: { es: "Élite de la CGO", en: "COG Elite Troopers" },
@@ -808,7 +814,7 @@ const GOW_DATA = {
       id: "cgo_gear_lanzallamas",
       image: "assets/units/cgo_gear_lanzallamas.webp",
       faction: "cog",
-      era: "expansion",
+      era: "gow2",
       points: 45,
       name: { es: "Gear Especialista Scorcher", en: "COG Scorcher Specialist" },
       role: { es: "Limpieza de Coberturas", en: "Cover Clearing Specialist" },
@@ -826,7 +832,7 @@ const GOW_DATA = {
       id: "locust_general_raam",
       image: "assets/units/locust_general_raam.webp",
       faction: "locust",
-      era: "base",
+      era: "gow1",
       points: 230,
       name: { es: "General RAAM", en: "General RAAM" },
       role: { es: "Comandante Supremo / Jefe", en: "Supreme Commander / Boss" },
@@ -842,7 +848,7 @@ const GOW_DATA = {
       id: "locust_guardia_theron",
       image: "assets/units/locust_guardia_theron.webp",
       faction: "locust",
-      era: "base",
+      era: "gow1",
       points: 110,
       name: { es: "Guardia Theron", en: "Theron Guard" },
       role: { es: "Élite Táctica", en: "Tactical Elite" },
@@ -858,7 +864,7 @@ const GOW_DATA = {
       id: "locust_drone",
       image: "assets/units/locust_drone.webp",
       faction: "locust",
-      era: "base",
+      era: "gow1",
       points: 30,
       name: { es: "Drone Locust", en: "Locust Drone" },
       role: { es: "Infantería Básica", en: "Core Infantry" },
@@ -874,7 +880,7 @@ const GOW_DATA = {
       id: "locust_grenadier",
       image: "assets/units/locust_grenadier.webp",
       faction: "locust",
-      era: "base",
+      era: "gow1",
       points: 40,
       name: { es: "Granadero Locust", en: "Locust Grenadier" },
       role: { es: "Asalto Cercano", en: "Close Assault" },
@@ -890,7 +896,7 @@ const GOW_DATA = {
       id: "locust_sniper",
       image: "assets/units/locust_sniper.webp",
       faction: "locust",
-      era: "base",
+      era: "gow1",
       points: 45,
       name: { es: "Francotirador Locust", en: "Locust Sniper" },
       role: { es: "Apoyo a Larga Distancia", en: "Long-Range Support" },
@@ -906,7 +912,7 @@ const GOW_DATA = {
       id: "locust_wretch",
       image: "assets/units/locust_wretch.webp",
       faction: "locust",
-      era: "base",
+      era: "gow1",
       points: 25,
       name: { es: "Desgraciado (Wretch)", en: "Wretch" },
       role: { es: "Hostigador en Manada", en: "Pack Skirmisher" },
@@ -921,7 +927,7 @@ const GOW_DATA = {
       id: "locust_boomer",
       image: "assets/units/locust_boomer.webp",
       faction: "locust",
-      era: "base",
+      era: "gow1",
       points: 95,
       name: { es: "Boomer", en: "Boomer" },
       role: { es: "Artillería Pesada", en: "Heavy Artillery" },
@@ -937,7 +943,7 @@ const GOW_DATA = {
       id: "locust_berserker",
       image: "assets/units/locust_berserker.webp",
       faction: "locust",
-      era: "base",
+      era: "gow1",
       points: 195,
       name: { es: "Berserker", en: "Berserker" },
       role: { es: "Monstruo Imparable", en: "Unstoppable Monster" },
@@ -952,7 +958,7 @@ const GOW_DATA = {
       id: "locust_corpser",
       image: "assets/units/locust_corpser.webp",
       faction: "locust",
-      era: "base",
+      era: "gow1",
       points: 320,
       name: { es: "Corpser (Jefe de Escenario)", en: "Corpser (Scenario Boss)" },
       role: { es: "Monstruo Gigante / Excavador", en: "Giant Monster / Burrower" },
@@ -967,7 +973,7 @@ const GOW_DATA = {
       id: "locust_kryll_swarm",
       image: "assets/units/locust_kryll_swarm.webp",
       faction: "locust",
-      era: "base",
+      era: "gow1",
       points: 60,
       name: { es: "Enjambre de Kryll", en: "Kryll Swarm" },
       role: { es: "Peligro Ambiental / Hostigador", en: "Environmental Hazard / Skirmisher" },
@@ -984,7 +990,7 @@ const GOW_DATA = {
       id: "locust_skorge",
       image: "assets/units/locust_skorge.webp",
       faction: "locust",
-      era: "expansion",
+      era: "gow2",
       points: 215,
       name: { es: "Skorge (Sumo Sacerdote Kantus)", en: "Skorge (High Priest Kantus)" },
       role: { es: "Comandante / Asesino Ágil", en: "Commander / Agile Assassin" },
@@ -1000,7 +1006,7 @@ const GOW_DATA = {
       id: "locust_kantus",
       image: "assets/units/locust_kantus.webp",
       faction: "locust",
-      era: "expansion",
+      era: "gow2",
       points: 85,
       name: { es: "Monje Kantus", en: "Kantus Monk" },
       role: { es: "Soporte y Curación", en: "Support & Healing" },
@@ -1016,7 +1022,7 @@ const GOW_DATA = {
       id: "locust_mauler",
       image: "assets/units/locust_mauler.webp",
       faction: "locust",
-      era: "expansion",
+      era: "gow2",
       points: 120,
       name: { es: "Boomer Mauler (Escudo y Mangual)", en: "Mauler Boomer (Shield & Flail)" },
       role: { es: "Tanque de Vanguardia", en: "Vanguard Tank" },
@@ -1031,7 +1037,7 @@ const GOW_DATA = {
       id: "locust_grinder",
       image: "assets/units/locust_grinder.webp",
       faction: "locust",
-      era: "expansion",
+      era: "gow2",
       points: 110,
       name: { es: "Boomer Grinder", en: "Grinder Boomer" },
       role: { es: "Fuego de Supresión Pesado", en: "Heavy Suppression Fire" },
@@ -1047,7 +1053,7 @@ const GOW_DATA = {
       id: "locust_ticker",
       image: "assets/units/locust_ticker.webp",
       faction: "locust",
-      era: "expansion",
+      era: "gow2",
       points: 20,
       name: { es: "Ticker (Bomba Viviente)", en: "Ticker (Living Bomb)" },
       role: { es: "Kamikaze Rápido", en: "Fast Kamikaze" },
@@ -1062,7 +1068,7 @@ const GOW_DATA = {
       id: "locust_bloodmount",
       image: "assets/units/locust_bloodmount.webp",
       faction: "locust",
-      era: "expansion",
+      era: "gow2",
       points: 135,
       name: { es: "Bloodmount (Bestia Blindada)", en: "Bloodmount (Armored Beast)" },
       role: { es: "Caballería Pesada / Choque", en: "Heavy Shock Cavalry" },
@@ -1080,7 +1086,7 @@ const GOW_DATA = {
       id: "lambent_drone",
       image: "assets/units/lambent_drone.webp",
       faction: "lambent",
-      era: "expansion",
+      era: "gow3",
       points: 35,
       name: { es: "Drone Lambent", en: "Lambent Drone" },
       role: { es: "Infantería Mutante", en: "Mutant Infantry" },
@@ -1096,7 +1102,7 @@ const GOW_DATA = {
       id: "lambent_wretch",
       image: "assets/units/lambent_wretch.webp",
       faction: "lambent",
-      era: "expansion",
+      era: "gow3",
       points: 30,
       name: { es: "Desgraciado Lambent", en: "Lambent Wretch" },
       role: { es: "Bomba Mutante Rápida", en: "Fast Mutant Bomb" },
@@ -1111,7 +1117,7 @@ const GOW_DATA = {
       id: "lambent_drudge",
       image: "assets/units/lambent_drudge.webp",
       faction: "lambent",
-      era: "expansion",
+      era: "gow3",
       points: 75,
       name: { es: "Drudge Lambent (Mutación de Cabeza)", en: "Lambent Drudge (Head Mutation)" },
       role: { es: "Amenaza Adaptable", en: "Adaptive Threat" },
@@ -1127,7 +1133,7 @@ const GOW_DATA = {
       id: "lambent_berserker",
       image: "assets/units/lambent_berserker.webp",
       faction: "lambent",
-      era: "expansion",
+      era: "gow3",
       points: 240,
       name: { es: "Berserker Lambent (Jefe)", en: "Lambent Berserker (Boss)" },
       role: { es: "Monstruo de Imulsión", en: "Imulsion Monster" },
@@ -1144,7 +1150,7 @@ const GOW_DATA = {
   scenarios: [
     {
       id: "classic_skirmish",
-      era: "base",
+      era: "gow1",
       pointsLimit: 300,
       name: {
         es: "Escaramuza Clásica (300 pts vs 300 pts)",
@@ -1179,7 +1185,7 @@ const GOW_DATA = {
     },
     {
       id: "corpser_assault",
-      era: "base",
+      era: "gow1",
       pointsLimit: 500,
       name: {
         es: "Cacería de Jefes / Asalto al Corpser (500 pts vs 500 pts)",
@@ -1215,7 +1221,7 @@ const GOW_DATA = {
     },
     {
       id: "berserker_tomb",
-      era: "base",
+      era: "gow1",
       pointsLimit: 250,
       name: {
         es: "La Tumba de la Berserker (250 pts vs 250 pts)",
@@ -1248,7 +1254,7 @@ const GOW_DATA = {
     },
     {
       id: "the_hollow",
-      era: "expansion",
+      era: "gow2",
       pointsLimit: 355,
       name: {
         es: "La Hondonada (350 pts vs 350 pts)",
@@ -1283,7 +1289,7 @@ const GOW_DATA = {
     },
     {
       id: "lambent_pandemic",
-      era: "expansion",
+      era: "gow3",
       pointsLimit: 250,
       name: {
         es: "Batalla a Tres Bandos: Pandemia Lambent (250 pts c/u)",

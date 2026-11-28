@@ -73,6 +73,15 @@
       return key ? i18n.t(key) : factionId;
     }
 
+    function eraLabel(eraId) {
+      const eraMap = {
+        gow1: "units.eraBadgeGow1",
+        gow2: "units.eraBadgeGow2",
+        gow3: "units.eraBadgeGow3"
+      };
+      return eraMap[eraId] ? i18n.t(eraMap[eraId]) : eraId;
+    }
+
     function showToast(message) {
       dom.toast.textContent = message;
       dom.toast.classList.add("show");
@@ -185,7 +194,7 @@
 
       dom.unitsGrid.innerHTML = list
         .map((u) => {
-          const eraLabel = u.era === "base" ? i18n.t("units.eraBadgeBase") : i18n.t("units.eraBadgeExp");
+          const unitEra = eraLabel(u.era);
           const weaponsRows = u.weapons
             .map((w) => {
               const ruleChips = w.rules.length
@@ -229,7 +238,7 @@
               <div>
                 <div class="datacard-meta-row">
                   <span class="faction-tag faction-tag--${u.faction}">${escapeHtml(factionLabel(u.faction))}</span>
-                  <span class="era-tag">${escapeHtml(eraLabel)}</span>
+                  <span class="era-tag">${escapeHtml(unitEra)}</span>
                 </div>
                 <h3 class="datacard-name">${escapeHtml(u.name[lang])}</h3>
                 <div class="datacard-role">${escapeHtml(u.role[lang])}</div>
@@ -392,7 +401,7 @@
       const lang = i18n.getLang();
       dom.scenariosGrid.innerHTML = data.scenarios
         .map((sc) => {
-          const eraLabel = sc.era === "base" ? i18n.t("units.eraBadgeBase") : i18n.t("units.eraBadgeExp");
+          const scEra = eraLabel(sc.era);
           const forcesHtml = sc.forces
             .map((f, fIdx) => {
               const listItems = f.units
@@ -419,7 +428,7 @@
           <article class="scenario-card">
             <div>
               <div class="datacard-meta-row mb-sm">
-                <span class="era-tag">${escapeHtml(eraLabel)}</span>
+                <span class="era-tag">${escapeHtml(scEra)}</span>
               </div>
               <h3 class="scenario-title">${escapeHtml(sc.name[lang])}</h3>
               <p class="scenario-desc">${escapeHtml(sc.description[lang])}</p>
@@ -473,9 +482,9 @@
 
       dom.glossaryGrid.innerHTML = list
         .map((g) => {
-          const badge = g.era === "base" ? i18n.t("units.eraBadgeBase") : i18n.t("units.eraBadgeExp");
+          const badge = eraLabel(g.era);
           return `
-          <div class="glossary-card glossary-card--${g.era === "base" ? "base" : "exp"}">
+          <div class="glossary-card glossary-card--${escapeHtml(g.era)}">
             <div class="glossary-head">
               <span class="glossary-term">${escapeHtml(g.key)}</span>
               <span class="era-tag">${escapeHtml(badge)}</span>
@@ -491,8 +500,7 @@
       if (!entry) return;
       lastFocusedEl = triggerEl || document.activeElement;
       dom.modalRuleTitle.textContent = rawRule;
-      dom.modalRuleEra.textContent =
-        entry.era === "base" ? i18n.t("modal.ruleBadgeBase") : i18n.t("modal.ruleBadgeExp");
+      dom.modalRuleEra.textContent = eraLabel(entry.era);
       dom.modalRuleDesc.textContent = entry[i18n.getLang()];
       dom.ruleModal.classList.add("open");
       dom.modalCloseBtn.focus();

@@ -1527,12 +1527,16 @@ select:disabled {
   padding: 16px 20px;
 }
 
-.glossary-card--exp {
-  border-top-color: var(--lambent);
+.glossary-card--gow1 {
+  border-top-color: var(--crimson);
 }
 
-.glossary-card--base {
-  border-top-color: var(--crimson);
+.glossary-card--gow2 {
+  border-top-color: var(--cog);
+}
+
+.glossary-card--gow3 {
+  border-top-color: var(--lambent);
 }
 
 .glossary-head {
