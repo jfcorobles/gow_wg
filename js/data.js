@@ -19,7 +19,8 @@ const GOW_DATA = {
         builder: "Escuadrón",
         scenarios: "Escenarios",
         scale: "Escala 32mm",
-        glossary: "Glosario"
+        glossary: "Glosario",
+        companion: "Companion"
       },
       hero: {
         badgeSystem: "Grimdark Future: Firefight v3.6.0",
@@ -119,6 +120,7 @@ const GOW_DATA = {
         copiedBtn: "¡Copiado!",
         printBtn: "Imprimir Tarjetas",
         clearBtn: "Vaciar",
+        openCompanion: "Jugar en Companion",
         unitsCount: "miniaturas"
       },
       scenarios: {
@@ -178,7 +180,8 @@ const GOW_DATA = {
         builder: "Squad Builder",
         scenarios: "Scenarios",
         scale: "32mm Scale",
-        glossary: "Glossary"
+        glossary: "Glossary",
+        companion: "Companion"
       },
       hero: {
         badgeSystem: "Grimdark Future: Firefight v3.6.0",
@@ -278,6 +281,7 @@ const GOW_DATA = {
         copiedBtn: "Copied!",
         printBtn: "Print Datacards",
         clearBtn: "Clear",
+        openCompanion: "Launch Companion",
         unitsCount: "models"
       },
       scenarios: {
